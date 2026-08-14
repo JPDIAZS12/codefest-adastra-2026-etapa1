@@ -1,0 +1,22 @@
+# Los artefactos pesados NO van en el árbol de git: superan el límite de
+# 100 MB por archivo de GitHub. Se publican como assets del Release.
+entrega/base_vectorial/
+entrega/grafo/
+*.faiss
+*.graphml
+
+# El ZIP de entrega también es un asset del Release, no un archivo versionado.
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*
